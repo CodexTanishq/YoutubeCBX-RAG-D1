@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+psycopg[binary]
+youtube-transcript-api
+langchain-core
+langchain-community
+langchain-classic
+langchain-google-genai
+langchain-postgres
+langchain-text-splitters
+rank-bm25
+flashrank
